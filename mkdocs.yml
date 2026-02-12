@@ -1,0 +1,4 @@
+site_name: My Docs
+site_url: https://GDD-Minor-Semester-2-25-26.github.io/docs
+theme:
+  name: material
